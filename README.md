@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**mabdulkadir0062-sys/mabdulkadir0062-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📌 About me
 
-Here are some ideas to get you started:
+i'm a Python data analysist that builds efficient data pipelines using Polars & interactive visualization with Plotly
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+. Python for data analysis
+. data cleaning, transformation $ aggregation(Polars)
+. data visualization (Plotly, Matplotlib & Seaborn)
+. basic SQL (mySQL)
+
+## 📫 Contact me
+
+. ✉️ m.abdulkadir.0062@gmail.com
+
+⭐ feel freely to explore my projects and reach out to collaborate or discuss more
