@@ -18,4 +18,4 @@ i'm a Python data analysist that builds efficient data pipelines using Polars & 
 
 . ✉️ m.abdulkadir.0062@gmail.com
 
-⭐ feel freely to explore my projects and reach out to collaborate or discuss more
+⭐ feel freely to explore my projects and reach out to collaborate and discuss more
