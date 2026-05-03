@@ -8,7 +8,7 @@ i'm a Python data analyst that builds efficient data pipelines using Polars & in
 
 . Python for data analysis
 
-. data cleaning, transformation $ aggregation(Polars)
+. data cleaning, transformation & aggregation(Polars)
 
 . data visualization (Plotly, Matplotlib & Seaborn)
 
