@@ -2,7 +2,7 @@
 
 ## 📌 About me
 
-i'm a Python data analysist that builds efficient data pipelines using Polars & interactive visualization with Plotly
+i'm a Python data analyst that builds efficient data pipelines using Polars & interactive visualization with Plotly
 
 ## 🛠️ Skills
 
