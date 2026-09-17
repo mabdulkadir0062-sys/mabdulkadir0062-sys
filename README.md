@@ -2,20 +2,20 @@
 
 ## 📌 About me
 
-i'm a Python data analyst that builds efficient data pipelines using Polars & interactive visualization with Plotly
+I'm an ML engineer who takes projects from raw data to trained models —
+cleaning and transforming data, engineering features, and training models
+that are ready to evaluate and ship.
 
 ## 🛠️ Skills
 
-. Python for data analysis
-
-. data cleaning, transformation & aggregation(Polars)
-
-. data visualization (Plotly, Matplotlib & Seaborn)
-
-. basic SQL (mySQL)
+- Python for machine learning & data analysis
+- Data cleaning, transformation & feature engineering (pandas, NumPy)
+- Model training & evaluation (scikit-learn)
+- Data visualization (Plotly, Matplotlib & Seaborn)
+- SQL (MySQL)
 
 ## 📫 Contact me
 
-. ✉️ m.abdulkadir.0062@gmail.com
+- ✉️ m.abdulkadir.0062@gmail.com
 
-⭐ feel freely to explore my projects and reach out to collaborate and discuss more
+⭐ feel free to explore my projects and reach out to collaborate and discuss more
